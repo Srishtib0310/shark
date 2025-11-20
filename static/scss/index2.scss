@@ -1,0 +1,1287 @@
+@use 'variables' ;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+*
+{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+
+body
+{
+    overflow-x: hidden;
+}
+
+.section1
+{
+    width: 100%;
+    background: rgba(198, 226, 254, 0.2);
+
+    .data
+    {
+        width: 100%;
+        max-width: 90%;
+        display: flex;
+        margin: auto;
+
+        .leftHero {
+            width: 40%;
+            display: flex;
+            flex-direction: column;
+            .headings {
+                font-size: 6.75rem;
+                line-height: 6.75rem;
+                color: variables.$deepBlue;
+            
+                .blueTxt {
+                  color: variables.$primaryBlue;
+                  text-decoration: underline;
+                }
+              }
+      
+            .para {
+              font-size: variables.$pText;
+              color: variables.$textColor;
+              text-align: justify;
+              padding-top: 2rem;
+            }
+      
+            .drop-section {
+              margin-top: 6.5rem;
+      
+              .op-d {
+                display: flex;
+      
+                .options {
+                  padding: 1rem;
+                  overflow: hidden;
+                  display: flex;
+                  justify-content: center;
+                  border: 1px solid #004681;
+                  background: rgba(64, 151, 255, 0.09);
+                  height: 6.25rem;
+                  border-radius: 1.875rem;
+      
+                  .b-left {
+                    border-left: 2px solid #cdcdcd;
+                    padding: 0.5rem 0;
+                    margin-left: 0.3rem;
+                  }
+      
+                  .s-1 {
+                    overflow: hidden;
+                    padding: 0.75rem;
+                    width: 50%;
+                    background: rgba(64, 151, 255, 0);
+                    color: #004681;
+                    font-size: 1.25rem;
+                  }
+      
+                  .s-1:focus-visible {
+                    outline: none;
+                  }
+                }
+      
+                .submit-arrow {
+                  background: linear-gradient(163.59deg,
+                      #055eaf 24.45%,
+                      rgba(103, 160, 214, 0.87) 99.72%);
+                  border-radius: 1.25rem;
+                  height: 6.25rem;
+                  width: 6.25rem;
+                  margin-left: 1.5rem;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                }
+      
+                .submit-arrow :hover {
+                  opacity: 0.5;
+                }
+              }
+            }
+          }
+      
+          .rightHero {
+            width: 60%;
+            display: flex;
+            justify-content: right;
+            position: relative;
+      
+            .heroImg {
+                display: flex;
+                justify-content: right;
+      
+                .girl {
+                  height: 75%;
+                  width: max-content;
+                }
+              }
+          }
+    }
+}
+
+@media only screen and (min-width:200px) and (max-width:567px) {
+.section1
+{
+    width: 100%;
+    background: rgba(198, 226, 254, 0.2);
+    .data
+    {
+        width: 100%;
+        max-width: 90%;
+        display: flex;
+        flex-direction: column-reverse;
+        margin: auto;
+
+
+        .leftHero {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            .headings {
+                font-size: 3rem;
+                line-height: 3rem;
+                color: variables.$deepBlue;
+            
+                .blueTxt {
+                  color: variables.$primaryBlue;
+                  text-decoration: underline;
+                }
+              }
+      
+            .para {
+              font-size:1rem;
+              color: variables.$textColor;
+              text-align: justify;
+              padding-top: 1rem;
+            }
+      
+            .drop-section {
+                display: flex;
+                justify-content: center;
+                margin-top: 2rem;
+      
+              .op-d {
+                display: flex;
+      
+                .options {
+                  padding: .5rem;
+                  overflow: hidden;
+                  display: flex;
+                  justify-content: center;
+                  border: 1px solid #004681;
+                  background: rgba(64, 151, 255, 0.09);
+                  height: 3rem;
+                  border-radius: 1rem;
+      
+                  .b-left {
+                    border-left: 2px solid #cdcdcd;
+                    padding: 0.5rem 0;
+                    margin-left: 0.3rem;
+                  }
+      
+                  .s-1 {
+                    overflow: hidden;
+                    padding: .5rem;
+                    width: 50%;
+                    background: rgba(64, 151, 255, 0);
+                    color: #004681;
+                    font-size: .5rem;
+                  }
+      
+                  .s-1:focus-visible {
+                    outline: none;
+                  }
+                }
+      
+                .submit-arrow {
+                  background: linear-gradient(163.59deg,
+                      #055eaf 24.45%,
+                      rgba(103, 160, 214, 0.87) 99.72%);
+                  border-radius: 1.25rem;
+                  height: 3rem;
+                  width: 3rem;
+                  display: flex;
+                  padding-top: 0rem;
+                  justify-content: center;
+                  align-items: center;
+                  .ic
+                  {
+                    height: 2rem;
+                  }
+                }
+      
+                .submit-arrow :hover {
+                  opacity: 0.5;
+                }
+              }
+            }
+          }
+      
+          .rightHero {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            position: relative;
+      
+            .heroImg {
+                height: max-content;
+                display: flex;
+                justify-content: center;
+      
+                .girl {
+                  height: 75%;
+                  width: 90%;
+                }
+              }
+          }
+      
+          
+    }
+}
+}
+
+@media only screen and (min-width:568px) and (max-width:992px) {
+    .section1
+{
+    width: 100%;
+    background: rgba(198, 226, 254, 0.2);
+
+    .data
+    {
+        width: 100%;
+        max-width: 90%;
+        display: flex;
+        margin: auto;
+        flex-direction: column-reverse;
+
+
+        .leftHero {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            .headings {
+                font-size: 4rem;
+                line-height: 4rem;
+                color: variables.$deepBlue;
+            
+                .blueTxt {
+                  color: variables.$primaryBlue;
+                  text-decoration: underline;
+                }
+              }
+      
+            .para {
+              font-size: variables.$pText;
+              color: variables.$textColor;
+              text-align: justify;
+              padding-top: 1rem;
+            }
+      
+            .drop-section {
+              margin-top: 3rem;
+      
+              .op-d {
+                display: flex;
+      
+                .options {
+                  padding: 1rem;
+                  overflow: hidden;
+                  display: flex;
+                  justify-content: center;
+                  border: 1px solid #004681;
+                  background: rgba(64, 151, 255, 0.09);
+                  height: 6.25rem;
+                  border-radius: 1.875rem;
+      
+                  .b-left {
+                    border-left: 2px solid #cdcdcd;
+                    padding: 0.5rem 0;
+                    margin-left: 0.3rem;
+                  }
+      
+                  .s-1 {
+                    overflow: hidden;
+                    padding: 0.75rem;
+                    width: 50%;
+                    background: rgba(64, 151, 255, 0);
+                    color: #004681;
+                    font-size: 1.25rem;
+                  }
+      
+                  .s-1:focus-visible {
+                    outline: none;
+                  }
+                }
+      
+                .submit-arrow {
+                  background: linear-gradient(163.59deg,
+                      #055eaf 24.45%,
+                      rgba(103, 160, 214, 0.87) 99.72%);
+                  border-radius: 1.25rem;
+                  height: 6.25rem;
+                  width: 6.25rem;
+                  margin-left: 1.5rem;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                }
+      
+                .submit-arrow :hover {
+                  opacity: 0.5;
+                }
+              }
+            }
+          }
+      
+          .rightHero {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+
+      
+            .heroImg {
+                height: max-content;
+                display: flex;
+                justify-content: center;
+      
+                .girl {
+                  height: 75%;
+                  width: 90%;
+                }
+              }
+          }
+      
+          
+    }
+}
+}
+
+.sectionsark
+{
+  width: 100%;
+  .datasark
+  {
+    width: 100%;
+    max-width: 60%;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    align-items: center;
+    padding: 5%;
+    .top
+        {
+            .heading
+            {
+              text-align: center;
+                font-weight: 500;
+                font-size: 4rem;
+                margin-bottom: 3rem;
+                color: variables.$deepBlue;
+                .blueTxt
+                {
+                    color: variables.$primaryBlue;
+                    text-decoration: underline;
+                }
+            }
+        }
+        .bottom
+        {
+          display: flex;
+          justify-content: center;
+          .sarkpara
+          {
+            font-size: 2rem;
+            color: variables.$deepBlue;
+            text-align: center;
+          }
+        }
+
+  }
+}
+
+@media only screen and (min-width:200px) and (max-width:567px){
+  .sectionsark
+{
+  width: 100%;
+  .datasark
+  {
+    
+    .top
+        {
+            .heading
+            {
+              text-align: center;
+                font-weight: 500;
+                font-size: 2rem;
+                margin-bottom: 1rem;
+                color: variables.$deepBlue;
+              
+            }
+        }
+        .bottom
+        {
+          display: flex;
+          justify-content: center;
+          .sarkpara
+          {
+            font-size: .9rem;
+            
+          }
+        }
+
+  }
+}
+}
+
+@media only screen and (min-width:567px) and (max-width:992px){
+  .sectionsark
+{
+  width: 100%;
+  .datasark
+  {
+    
+    .top
+        {
+            .heading
+            {
+              text-align: center;
+                font-weight: 500;
+                font-size: 3rem;
+                margin-bottom: 1.5rem;
+              
+            }
+        }
+        .bottom
+        {
+          display: flex;
+          justify-content: center;
+          .sarkpara
+          {
+            font-size: 1.2rem;
+            
+          }
+        }
+
+  }
+}
+}
+
+
+.section2
+{
+    width: 100%;
+    .datasecond
+    {
+        width: 100%;
+        max-width: 90%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        // justify-content: center;
+        align-items: center;
+        .top
+        {
+            .heading
+            {
+                font-weight: 500;
+                font-size: 4rem;
+                color: variables.$deepBlue;
+                .blueTxt
+                {
+                    color: variables.$primaryBlue;
+                    text-decoration: underline;
+                }
+            }
+        }
+        .bottom
+        {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            align-items: center;
+            justify-content: center;
+            .item
+            {
+                height: 15rem;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 5%;
+                text-align: center;
+                .itemimg
+                {
+                    height: 5rem;
+                    width: 5rem;
+                }
+                
+            }
+        }
+    }
+}
+
+@media only screen and (min-width:200px) and (max-width:567px) {
+
+    .section2
+{
+    width: 100%;
+    .datasecond
+    {
+        width: 100%;
+        max-width: 90%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        // justify-content: center;
+        align-items: center;
+        .top
+        {
+            .heading
+            {
+                text-align: center;
+                font-size: 2rem;
+                font-weight: 500;
+            }
+            
+        }
+        .bottom
+        {
+            display: grid;
+            grid-template-columns: repeat(1,1fr);
+            align-items: center;
+            justify-content: center;
+            .item
+            {
+                height: 10rem;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 5%;
+                text-align: center;
+                .item-heading
+                {
+                    font-size:.8rem;
+                }
+                .item-para
+                { 
+                  font-size: .6rem;
+                  text-align: center;
+                }
+                .itemimg
+                {
+                    height: 5rem;
+                    width: 5rem;
+                }
+            }
+        }
+    }
+}
+}
+@media only screen and (min-width:567px) and (max-width:992px) {
+  .section2
+{
+    width: 100%;
+    .datasecond
+    {
+        width: 100%;
+        max-width: 90%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        // justify-content: center;
+        align-items: center;
+        .top
+        {
+            .heading
+            {
+                text-align: center;
+                font-size: 3rem;
+            }
+        }
+        .bottom
+        {
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            align-items: center;
+            justify-content: center;
+            .item
+            {
+                height: 15rem;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 5%;
+                text-align: center;
+                .itemimg
+                {
+                    height: 5rem;
+                    width: 5rem;
+                }
+                .item-heading
+                {
+                  font-size: .9rem;
+                }
+                .item-para
+                {
+                  font-size: .7rem;
+                }
+            }
+        }
+    }
+}
+}
+
+
+.section5
+{
+    width: 100%;
+    .datasection5
+    {
+        width: 100%;
+        max-width: 80%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        .sec5top
+        {
+            .heading
+            {
+                text-align: center;
+                font-size: 4rem;
+                font-weight: 500;
+                letter-spacing: -.2rem;
+                color: variables.$deepBlue;
+                .blueTxt
+                {
+                    color: variables.$primaryBlue;
+                    text-decoration: underline;
+                }
+            }
+        }
+        .sec5bottom
+        {
+            padding: 4rem 0rem;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 3rem;
+            .sec5-item
+            {
+                width: fit-content;
+                padding: 1rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background: rgba(255, 255, 255, 0.48);
+                box-shadow: 0px 4px 8px 2px rgba(154, 154, 154, 0.25);
+                border-radius: 30px;
+                column-gap: 1rem;
+                .logo
+                {
+                    .sec5logo
+                    {
+                        height: 5rem;
+                    }
+                }
+                .desc
+                {
+                    .sec5-heading
+                    {
+                        padding-bottom: .7rem;
+                    }
+                    .sec5-para
+                    {
+                        color: #8A8A8A;
+                        font-size: .8rem;
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+@media only screen and (min-width:200px) and (max-width:567px){
+    .section5
+    {
+        width: 100%;
+        .datasection5
+        {
+            width: 100%;
+            max-width: 80%;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            .sec5top
+            {
+                .heading
+                {
+                    text-align: center;
+                    font-size: 2rem;
+                    font-weight: 500;
+                    letter-spacing: -.2rem;
+                    color: variables.$deepBlue;
+                    .blueTxt
+                    {
+                        color: variables.$primaryBlue;
+                        text-decoration: underline;
+                    }
+                }
+            }
+            .sec5bottom
+            {
+                padding: 4rem 0rem;
+                display: grid;
+                grid-template-columns: repeat(1,1fr);
+                gap: 3rem;
+                .sec5-item
+                {
+                    width: fit-content;
+                    padding: .5rem;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    background: rgba(255, 255, 255, 0.48);
+                    box-shadow: 0px 4px 8px 2px rgba(154, 154, 154, 0.25);
+                    border-radius: 30px;
+                    column-gap: 1rem;
+                    .logo
+                    {
+                        .sec5logo
+                        {
+                            height: 5rem;
+                        }
+                    }
+                    .desc
+                    {
+                      text-align: center;
+                        .sec5-heading
+                        {
+                          font-size: .8rem;
+                            padding-bottom: 0rem;
+                        }
+                        .sec5-para
+                        {
+                            color: #8A8A8A;
+                            font-size: .6rem;
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+}
+@media only screen and (min-width:567px) and (max-width:1200px){
+    .section5
+    {
+        width: 100%;
+        .datasection5
+        {
+            width: 100%;
+            max-width: 80%;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            .sec5top
+            {
+                .heading
+                {
+                    font-size: 3rem;
+                    font-weight: 500;
+                    letter-spacing: -.2rem;
+                    color: variables.$deepBlue;
+                    .blueTxt
+                    {
+                        color: variables.$primaryBlue;
+                        text-decoration: underline;
+                    }
+                }
+            }
+            .sec5bottom
+            {
+                padding: 4rem 0rem;
+                display: grid;
+                grid-template-columns: repeat(2,1fr);
+                gap: 3rem;
+                .sec5-item
+                {
+                    width: fit-content;
+                    padding: 1rem;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    background: rgba(255, 255, 255, 0.48);
+                    box-shadow: 0px 4px 8px 2px rgba(154, 154, 154, 0.25);
+                    border-radius: 30px;
+                    column-gap: 1rem;
+                    .logo
+                    {
+                        .sec5logo
+                        {
+                            height: 5rem;
+                        }
+                    }
+                    .desc
+                    {
+                        .sec5-heading
+                        {
+                          font-size: .9rem;
+                            padding-bottom: .7rem;
+                        }
+                        .sec5-para
+                        {
+                            color: #8A8A8A;
+                            font-size: .7rem;
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+.section6
+{
+  width: 100%;
+  .datasection6
+  {
+    width: 100%;
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .top
+    {
+      .heading
+            {
+                text-align: center;
+                font-size: 4rem;
+                font-weight: 500;
+                color: variables.$deepBlue;
+                .blueTxt
+                {
+                    color: variables.$primaryBlue;
+                    text-decoration: underline;
+                }
+            }
+    }
+    
+    .bottom
+    {
+      display: flex;
+      align-items: center;
+      margin: 5% 0%;
+      .sec6left
+      {
+        width: 40%;
+        display: flex;
+        justify-content: center;
+        column-gap: 3rem;
+        .twoimg
+        {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .sec6img
+            {
+              height: 7rem;
+              width: max-content;
+            }
+        .img6right
+        {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          row-gap: 3rem;
+          .big
+          {
+            .bigimg
+            {
+              height: 12rem;
+              width: max-content;
+            }
+          }
+        }
+      }
+      .middle
+    {
+      width: 10%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      .middleimg
+      {
+        height: 30rem;
+        width: max-content;
+      }
+      .circle
+      {
+        width: 3.8rem;
+        height: 3.8rem;
+        background: #FFFFFF;
+        border: 1.5px solid #3178BE;
+        border-radius: 50%;
+        box-shadow: 0px 4px 4px 2px rgba(201, 201, 201, 0.25);
+      }
+      .circle1
+      {
+        position: absolute;
+        top: 15%;
+      }
+      .circle2
+      {
+        position: absolute;
+        top: 30%;
+        
+      }
+      .circle3
+      {
+        position: absolute;
+        top: 45%;
+
+      }
+      .circle4
+      {
+        position: absolute;
+        top: 60%;
+
+      }
+      .circle5
+      {
+        position: absolute;
+        top: 75%;
+
+      }
+    }
+      .sec6right
+      {
+        width: 60%;
+        text-align: center;
+        font-size: 1.5rem;
+        color: variables.$primaryBlue;
+        .name-heading
+        {
+          text-align: left;
+          color: variables.$deepBlue;
+        }
+        .hide-sec
+        {
+          display: none;
+        }
+        
+      }
+    }
+
+  }
+}
+
+.circle-active
+{
+  background: linear-gradient(167.41deg, #0566B8 -4.24%, #001A38 116.71%) !important;
+  box-shadow: 0px 4px 4px 2px rgba(201, 201, 201, 0.25) !important;  
+}
+
+.show
+{
+  display: block !important;
+}
+
+@media only screen and (min-width:200px) and (max-width:567px) {
+.section6
+{
+  width: 100%;
+  .datasection6
+  {
+    width: 100%;
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .top
+    {
+      .heading
+            {
+                text-align: center;
+                font-size: 2rem;
+                font-weight: 500;
+                color: variables.$deepBlue;
+                .blueTxt
+                {
+                    color: variables.$primaryBlue;
+                    text-decoration: underline;
+                }
+            }
+    }
+    
+    .bottom
+    {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 5% 0%;
+      .sec6left
+      {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        column-gap: 1rem;
+        .twoimg
+        {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .sec6img
+            {
+              height: 3rem;
+              width: max-content;
+            }
+        .img6right
+        {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          row-gap: 1rem;
+          .big
+          {
+            .bigimg
+            {
+              height: 7rem;
+              width: max-content;
+            }
+          }
+        }
+      }
+      .middle
+    {
+      height: 5rem;
+      transform: rotate(-90deg);
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      .middleimg
+      {
+        height: 15rem;
+        width: max-content;
+      }
+      .circle
+      {
+        width: 2rem;
+        height: 2rem;
+        background: #FFFFFF;
+        border: 1.5px solid #3178BE;
+        border-radius: 50%;
+        box-shadow: 0px 4px 4px 2px rgba(201, 201, 201, 0.25);
+      }
+      .circle1
+      {
+        position: absolute;
+        top: -85%;
+      }
+      .circle2
+      {
+        position: absolute;
+        top: -30%;
+        
+      }
+      .circle3
+      {
+        position: absolute;
+        top: 30%;
+
+      }
+      .circle4
+      {
+        position: absolute;
+        top: 90%;
+
+      }
+      .circle5
+      {
+        position: absolute;
+        top: 145%;
+
+      }
+    }
+      .sec6right
+      {
+        width: 100%;
+        font-size: .8rem;
+        .name-heading
+        {
+          text-align: center;
+          color: variables.$deepBlue;
+        }
+      }
+    }
+
+  }
+}
+
+}
+
+@media only screen and (min-width:567px) and (max-width:992px) {
+.section6
+{
+  width: 100%;
+  .datasection6
+  {
+    width: 100%;
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .top
+    {
+      .heading
+            {
+                text-align: center;
+                font-size: 3rem;
+                font-weight: 500;
+                color: variables.$deepBlue;
+                .blueTxt
+                {
+                    color: variables.$primaryBlue;
+                    text-decoration: underline;
+                }
+            }
+    }
+    
+    .bottom
+    {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 5% 0%;
+      .sec6left
+      {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        column-gap: 1rem;
+        .twoimg
+        {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .sec6img
+            {
+              height: 6rem;
+              width: max-content;
+            }
+        .img6right
+        {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          row-gap: 1rem;
+          .big
+          {
+            .bigimg
+            {
+              height: 12rem;
+              width: max-content;
+            }
+          }
+        }
+      }
+      .middle
+    {
+      height: 5rem;
+      transform: rotate(-90deg);
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      .middleimg
+      {
+        height: 15rem;
+        width: max-content;
+      }
+      .circle
+      {
+        width: 2rem;
+        height: 2rem;
+        background: #FFFFFF;
+        border: 1.5px solid #3178BE;
+        border-radius: 50%;
+        box-shadow: 0px 4px 4px 2px rgba(201, 201, 201, 0.25);
+      }
+      .circle1
+      {
+        position: absolute;
+        top: -85%;
+      }
+      .circle2
+      {
+        position: absolute;
+        top: -30%;
+        
+      }
+      .circle3
+      {
+        position: absolute;
+        top: 30%;
+
+      }
+      .circle4
+      {
+        position: absolute;
+        top: 90%;
+
+      }
+      .circle5
+      {
+        position: absolute;
+        top: 145%;
+
+      }
+    }
+      .sec6right
+      {
+        width: 100%;
+        font-size: 1rem;
+      }
+    }
+
+  }
+}
+
+}

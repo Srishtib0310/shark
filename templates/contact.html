@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/static/image/Logo-sharkoversease.svg" type="image/svg">
+    <link rel="stylesheet" href="/static/css/contact.min.css">
+    <!-- <link rel="stylesheet" href="/static/css/course.min.css"> -->
+</head>
+<body>
+    {% include 'partials/header.html' %}
+    <input type="hidden" name="" id="hiddenCsrfToken" value="{{csrf_token}}">
+    <section id="contact_sect">
+        <article class="contact_head">
+            <p class="cont_p">Contact</p>
+        </article>
+        <article class="contact_btm" id="registr-sect">
+            <aside class="left_sect">
+                <div class="left-hd">   
+                    <p class="hd-p">Get in Touch</p>
+                    <p class="btm-p">Explore opportunities with <span class="blueTxt">Sharkoverseas</span>  </p>
+                </div>
+                <hr class="hr">
+                <div class="left-btm">
+                    <ul type="none" class="contact-list">
+                        <li class="cont-li">
+                            <img src="/static/image/contactpage/Call contact us.svg" alt="..." class="img-li">
+                            <p class="phone">Call : +91-9587778807</p>
+                        </li>
+                        <li class="cont-li">
+                            <img src="/static/image/contactpage/Wp contact us.svg" alt="..." class="img-li">
+                            <p class="whatsapp">Whatsapp : +91-9587778807</p>
+                        </li>
+                        <li class="cont-li">
+                            <img src="/static/image/contactpage/Mail contact us.svg" alt="..." class="img-li">
+                            <p class="email">E-mail : info@sharkoverseas.com</p>
+                        </li>
+                        <li class="cont-li">
+                            <img src="/static/image/contactpage/locate contact us.svg" alt="..." class="img-li">
+                            <p class="address">G-9 Apra North Ex Plaza 
+                                Plot No.H-2, Netaji Subhash place, 
+                                New Delhi-110034</p>
+                        </li>
+                    </ul>
+                    <div class="social">
+                        <p class="social-p">We are also available on</p>
+                        <ul type="none" class="social-icon">
+                            <li class="social-li">
+                              <a href="" target="_blank">
+                                <img src="/static/image/contactpage/Whatsapp.svg" alt="">
+                              </a>
+                            </li>
+                            <li class="social-li">
+                              <a href="https://www.facebook.com/sharkoverseasedu" target="_blank">
+                                <img src="/static/image/contactpage/Facebook.svg" alt="">
+                              </a>
+                            </li>
+                            <li class="social-li">
+                              <a href="https://www.instagram.com/sharkoverseasedu/" target="_blank">
+                                <img src="/static/image/contactpage/instagram.svg" alt="">
+                              </a>
+                            </li>
+                            <li class="social-li">
+                              <a href="https://www.linkedin.com/in/sharkoverseasedu/" target="_blank">
+                                <img src="/static/image/contactpage/Linkedin.svg" alt="">
+                              </a>
+                            </li>
+                            <li class="social-li">
+                              <a href="https://www.youtube.com/@sharkoverseasedu" target="_blank">
+                                <img src="/static/image/contactpage/Youtube.svg" alt="">
+                              </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+            <aside class="right_sect">
+                <div class="query-form">
+                    <aside class="question">
+                        Do you have any Questions?
+                        <br>
+                        Feel free to reach us
+                    </aside>
+                    <aside class="nameDiv">
+                        <label class="name">Name*</label>
+                        <input type="text" placeholder="Enter Full Name" class="nameInput input" id="enquiryName">
+                    </aside>
+                    <aside class="contDiv">
+                        <div class="mail">
+                            <label class="email">Email*</label>
+                            <input type="text" placeholder="Enter Email I'd" class="mailInput input" id="enquiryEmail">
+                        </div>
+                        <div class="cont">
+                            <label class="mobile">Contact No.*</label>
+                            <input type="text" placeholder="Enter Contact no." class="contactInput input" id="enquiryPhone">
+                        </div>
+                    </aside>
+                    <aside class="courseDiv">
+                        <label class="course">Choose Your Course*</label>
+                        <input type="text" placeholder="Medicine" class="courseInput input" id="enquiryCourse">
+                    </aside>
+                    <aside class="stateDiv">
+                        <label class="state">Select State*</label>
+                        <input type="text" placeholder="Andra Pradesh" class="stateInput input" id="enquiryState">
+                    </aside>
+                    <aside class="submitDiv">
+                        <button class="submitBtn" onclick="applicatioinForm(event)" data-status="contactUs">Submit</button>
+                    </aside>
+                </div>
+            </aside>
+        </article>
+    </section>
+    {% include 'partials/footer.html' %}
+    <script src="../static/js/customModal.js"></script>
+    <script src="/static/js/index2.js" ></script>
+
+    <script src="/static/js/common.js"></script>
+    
+</body>
+</html>

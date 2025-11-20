@@ -1,0 +1,119 @@
+<link rel="stylesheet" href="/static/css/common.min.css">
+
+<footer>
+    <input type="hidden" name="" id="hiddenCsrfToken" value="{{csrf_token}}">
+    <section id="footer">
+        <article class="footer-cont">
+            <aside class="ft-desc company">
+                <h2 class="ft-head">Company</h2>
+                <ul type="none" class="ft-list">
+                    <li class="ft-li"><a href="{% url 'about' %}">About us</a></li>
+                    <li class="ft-li"><a href="{% url 'contact' %}">Contact us</a></li>
+                    <li class="ft-li">Our Services</li>
+                    <li class="ft-li"><a href="#faq-sect">FAQ</a></li>
+                </ul>
+            </aside>
+            <aside class="ft-desc policy">
+                <h2 class="ft-head">Customer Policies</h2>
+                <ul type="none" class="ft-list">
+                    <li class="ft-li">Terms and Conditions</li>
+                    <li class="ft-li">Privacy Policy</li>
+                </ul>
+            </aside>
+            <aside class="ft-desc signUp">
+                <h2 class="ft-head">Sign Up</h2>
+                <ul type="none" class="ft-list">
+                    <div class="mailDiv">
+                        <li class="ft-li">Enter your Mail id to get All the Updates.</li>
+                        <li class="ft-li">
+                            <input type="text" class="inputMail" id="enquiryEmail" placeholder="Enter your E-mail" name="email" />
+                            <button class="submitMail" type="submit" data-status="onlyEmail" onclick="applicatioinFormFooter(event)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                                    class="bi bi-arrow-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z" />
+                                </svg></button>
+                    </div>
+                    <div class="connectMsg">
+                        <p class="connect">Keep in Touch</p>
+                        <div class="social-icons">
+                            <li class="icon-li"><a href="https://www.facebook.com/sharkoverseasedu" target="_blank"><img
+                                        src="/static/image/fb-icon.svg" alt=""> </a></li>
+                            <li class="icon-li"><a href="https://twitter.com/sharkoverseas" target="_blank"><img
+                                        src="/static/image/twitter-icon.svg" alt=""></a></li>
+                            <li class="icon-li"><a href="https://www.instagram.com/sharkoverseasedu/"
+                                    target="_blank"><img src="/static/image/insta-icon.svg" alt=""></a></li>
+                        </div>
+                    </div>
+                    </li>
+
+                </ul>
+            </aside>
+            <aside class="ft-desc links">
+                <h2 class="ft-head">Quick Links</h2>
+                <ul type="none" class="ft-list">
+                    <li class="ft-li"><a href="">Courses</a></li>
+                    <li class="ft-li"><a href="">Colleges</a></li>
+                    <li class="ft-li"><a href="">Degree</a></li>
+                    <li class="ft-li"><a href="">Sucess Stories</a></li>
+                </ul>
+            </aside>
+            <aside class="ft-desc contact">
+                <h2 class="ft-head">Contact</h2>
+                <ul type="none" class="ft-list">
+                    <li class="ft-li address">Netaji Subhash place,
+                        New Delhi-110034</li>
+                    <li class="ft-li"><a href="tel:+91xxxxxxxxxx" target="_blank">+91xxxxxxxxxx</a></li>
+                    <li class="ft-li"><a href="mailto: info@shark.com"
+                            target="_blank">info@sharkoverseas.com</a></li>
+                </ul>
+            </aside>
+        </article>
+    </section>
+    <script>
+        const applicatioinFormFooter = (e) => {
+            let currentBtn = e.currentTarget
+            let currentStatus = currentBtn.getAttribute('data-status')
+            let email = document.querySelector('.inputMail').value.trim()
+
+
+            if (email.length == 0) {
+                alert('Please enter your email')
+            }
+
+            else {
+                let dataTosend = {}
+                if (currentStatus == 'onlyEmail') {
+                    dataTosend = {
+                        'email': email,
+                        'status':'onlyEmail'
+                    }
+                }
+
+                // console.log(dataTosend) 
+
+                fetch('/applicationForm/', {
+                    method: 'POST',
+                    credentials: 'same-origin',
+                    headers: {
+                        'Accept': 'application/json', 'X-CSRFToken': document.getElementById('hiddenCsrfToken').value,
+                    },
+                    body: JSON.stringify(dataTosend)
+                }).then(res => {
+                    return res.json();
+                }).then(data => {
+                    switch (data.status) {
+                        case 'failed':
+                            alert('Something went wrong! Please try again after some time...');
+                            break;
+                        default:
+                            document.getElementById('enquiryEmail').value = ''
+
+                            alert('Thank you for your response , we will get back to you soon')
+
+                    }
+                })
+            }
+        }
+    </script>
+</footer>

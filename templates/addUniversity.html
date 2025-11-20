@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .main-container
+        {
+            max-width: 1920px;
+            margin: auto;
+        }
+        .form-container
+        {
+            width: 100%;
+            max-width: 90%;
+            margin: auto;
+            padding: 3rem;
+        }
+        form
+        {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            row-gap: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <section class="main-container">
+        <article class="form-container">
+            <form method="POST" id="addUniversityForm" action="/saveUniversityInfo/" enctype="multipart/form-data">
+                {% csrf_token %}
+                <div>
+                    <label for="University">University Name: </label>
+                    <input type="text" name="university" id="University">
+                </div>
+                <div>
+                    <label for="UniversityImage">University Image: </label>
+                    <input type="file" name="universityimage" id="UniversityImage">
+                </div>
+                <div>
+                    <label for="Course">Course : </label>
+                    <input type="text" name="course" id="Course">
+                </div>
+                <div>
+                    <label for="Country">Country : </label>
+                    <input type="text" name="country" id="Country">
+                </div>
+                <div>
+                    <label for="Degree">Degree : </label>
+                    <input type="text" name="degree" id="Degree">
+                </div>
+                <div>
+                    <label for="UniversityType">University Type : </label>
+                    <input type="text" name="universitytype" id="UniversityType">
+                </div>
+                <div>
+                    <label for="MediumOfCourse">Medium of Course : </label>
+                    <input type="text" name="mediumofcourse" id="MediumOfCourse">
+                </div>
+                <div>
+                    <label for="EstdYear">Estd. Year : </label>
+                    <input type="number" name="estdyear" id="EstdYear">
+                </div>
+                <div>
+                    <label for="WorldRank">World Rank : </label>
+                    <input type="number" name="worldrank" id="WorldRank">
+                </div>
+                <div>
+                    <label for="ECFMGStatus">ECFMG Status : </label>
+                    <input type="text" name="ecfmgstatus" id="ECFMG Status">
+                </div>
+                <div>
+                    <label for="AvailableIntake">Available Intake : </label>
+                    <input type="text" name="availableintake" id="AvailableIntake">
+                </div>
+                <div>
+                    <label for="UniversityGrade">University Grade : </label>
+                    <input type="text" name="universitygrade" id="UniversityGrade">
+                </div>
+                <div>
+                    <label for="CourseDuration">Course Duration : </label>
+                    <input type="text" name="courseduration" id="Course Duration">
+                </div>
+                <div>
+                    <label for="CourseFee">Course Fee : </label>
+                    <input type="text" name="coursefee" id="Course Fee">
+                </div>
+                <div>
+                    <label for="Specialization">Specialization : </label>
+                    <input type="text" name="specialization" id="Specialization">
+                </div>
+                <div>
+                    <button type="submit">Save</button>
+                </div>
+            </form>
+        </article>
+    </section>
+</body>
+</html>

@@ -1,0 +1,53 @@
+ <!-- =? CUSTO0M MODAL -->
+  <dialog data-modal id="modalForm">
+    <button id="closeModalBtn" onclick="closeModalFunc()">&times;</button>
+    <input type="hidden" value="" id="universityInfoDocId" />
+    <aside class="registerForm">
+      <ul class="reg-form" type="none">
+        <li class="register-li">
+          <div>
+            <h1 class="bold-txt headings"><span class="blueTxt">A</span>pplication Form</h1>
+          </div>
+
+        </li>
+        <li class="register-li reg-li">
+          <div class="register-center">
+            <p class="label">Name</p>
+            <input type="text" class="input inputname" name="name" id="enquiryName" placeholder="Enter your Full Name">
+          </div>
+        </li>
+        <li class="register-li reg-li">
+          <div class="register-center">
+            <p class="label">E-mail</p>
+            <input type="text" class="input inputemail" name="email" id="enquiryEmail"
+              placeholder="Enter your Mail-I'd">
+          </div>
+
+        </li>
+        <li class="register-li reg-li">
+          <div class="register-center">
+            <p class="label">Contact No.</p>
+            <input type="text" class="input inputcontact" name="contact" id="enquiryPhone"
+              placeholder="Enter your Contact No.">
+          </div>
+        </li>
+        <li class="register-li reg-li">
+          <div class="register-center">
+            <p class="label">Choose Your Course</p>
+            <input type="text" class="input inputcourse" name="course" id="enquiryCourse" placeholder="Medical">
+          </div>
+        </li>
+        <li class="register-li reg-li">
+          <div class="register-center">
+            <p class="btn-cmnt">
+              <a href=""><span class="blueTxt">Click here</span></a>
+              to schedule a meeting with a Directress
+            </p>
+            <input type="submit" id="modalStatusBtn" data-status="freeCounsellingbtn" onclick="applicatioinForm(event)" class="input submit"
+              value="Apply Now">
+          </div>
+
+        </li>
+      </ul>
+    </aside>
+  </dialog>

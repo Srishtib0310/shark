@@ -1,0 +1,134 @@
+<link rel="stylesheet" href="/static/css/common.min.css">
+
+
+<!-- WhatsApp Icon -->
+<a target="_blank" href="https://wa.me/+918810280813" class="btn whatsappIcon">
+  <img src="/static/image/whatsapp-svg.svg" alt="Connect on WhatsApp" />
+</a>
+<!-- /WhatsApp Icon -->
+<header id="header">
+  <section class="headerCta">
+    <div class="headerCoverLeft"></div>
+    <div class="headerCoverRight"></div>
+    <div class="content">
+      <a href="tel:+918810280813" class="phoneCta actualCta">
+        <img src="/static/image/iconPhone.svg" alt="Call" />
+        <span>+91xxxxxxxxxx</span>
+      </a>
+      <a href="tel:+918810280813" class="whatsappCta actualCta">
+        <img src="/static/image/whatsapp-svg.svg" alt="Whatsapp" />
+        <span>+91xxxxxxxxxx</span>
+      </a>
+      <a href="mailto:info@sharkoverseas.com" class="mailCta actualCta">
+        <img src="/static/image/iconMail.svg" alt="E-Mail" />
+        <span>info@shark.com</span>
+      </a>
+    </div>
+  </section>
+  <section id="nav-sect">
+    <article class="logo">
+      <a href="https://sharkoverseas.com/">
+        <img src="/static/image/Logo-sharkoversease.svg" class="logo-img" alt="">
+      </a>
+    </article>
+    <article class="navbar">
+      <span onclick="showMenu()" class="openbar">&#9776;</span>
+      <div class="menu">
+        <span class="closebar" onclick="clearMenu()">&times;</span>
+        <ul type="none" class="nav">
+          <li class="nav-li"><a class="nav-a" href="{% url 'home' %}">Home</a></li>
+          <!-- <li class="nav-li Courses" onclick="drop(event)" data-count="0" >
+              <a class="nav-a"  >Courses</a>
+              <img class="drop-icon" src="/static/image/dropdownsign.svg" alt="">
+              <ul type="none" class="course-drop drop-ul">
+                <li class="course"><a class="drop-a" href="{% url 'course' 'MBBS' %}">MBBS</a></li>
+                <li class="course"><a class="drop-a" href="{% url 'course' 'Engineering' %}">Engineering</a></li>
+                <li class="course"><a class="drop-a" href="{% url 'course' 'Design' %}">Design</a></li>
+                <li class="course"><a class="drop-a" href="{% url 'course' 'Media & Arts' %}">Media & Arts</a></li>
+                <li class="course"><a class="drop-a" href="{% url 'course' 'Business' %}">Business</a></li>
+                <li class="course"><a class="drop-a" href="{% url 'course' 'Aviation' %}">Aviation</a></li>
+                <li class="course"><a class="drop-a" href="{% url 'course' 'Hospitality' %}">Hospitality</a></li>
+              </ul>
+              </li> -->
+
+          <li class="nav-li desktopUl" data-count="0">
+            <!-- <div class="navDiv"> -->
+            <a class="nav-a">Study Abroad </a>
+            <img class="drop-icon" src="/static/image/dropdownsign.svg" alt="">
+            <!-- </div> -->
+            <ul type="none" class="abroad-drop drop-ul">
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-russia' %}">MBBS in Russia</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-georgia' %}">MBBS in Georgia</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-china' %}">MBBS in China</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-america' %}">MBBS in Central
+                  America</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-bangladesh' %}">MBBS in Bangladesh</a>
+              </li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-kazakhstan' %}">MBBS in Kazakhstan</a>
+              </li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-nepal' %}">MBBS in Nepal</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-kyrgyzstan' %}">MBBS in Kyrgyzstan</a>
+              </li>
+              <!-- <li class="abroad"><a class="drop-a" href="{% url 'course' 'India' %}">MBBS in India</a></li> -->
+            </ul>
+          </li>
+          <li class="nav-li mobileUl" onclick="drop(event)" data-count="0">
+            <!-- <div class="navDiv"> -->
+            <a class="nav-a">Study Abroad </a>
+            <img class="drop-icon" src="/static/image/dropdownsign.svg" alt="">
+            <!-- </div> -->
+            <ul type="none" class="abroad-drop drop-ul">
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-russia' %}">MBBS in Russia</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-georgia' %}">MBBS in Georgia</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-china' %}">MBBS in China</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-america' %}">MBBS in Central
+                  America</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-bangladesh' %}">MBBS in Bangladesh</a>
+              </li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-kazakhstan' %}">MBBS in Kazakhstan</a>
+              </li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-nepal' %}">MBBS in Nepal</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-kyrgyzstan' %}">MBBS in Kyrgyzstan</a>
+              </li>
+              <!-- <li class="abroad"><a class="drop-a" href="{% url 'course' 'India' %}">MBBS in India</a></li> -->
+            </ul>
+          </li>
+          <li class="nav-li" onclick="drop(event)" data-count="0">
+            <a href="{% url 'course' 'russia' %}" class="nav-a">MBBS</a>
+            <img class="drop-icon" src="/static/image/dropdownsign.svg" alt="">
+            <ul type="none" class="abroad-drop drop-ul">
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-russia' %}">Russia</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-georgia' %}">Georgia</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-china' %}">China</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-america' %}">Central America</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-bangladesh' %}">Bangladesh</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-kazakhstan' %}">Kazakhstan</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-nepal' %}">Nepal</a></li>
+              <li class="abroad"><a class="drop-a" href="{% url 'course' 'mbbs-in-kyrgyzstan' %}">Kyrgyzstan</a></li>
+              <!-- <li class="abroad"><a class="drop-a" href="{% url 'mbbs' 'India' %}">MBBS in India</a></li> -->
+            </ul>
+          </li>
+          <li class="nav-li"><a class="nav-a" href="{% url 'about' %}">About Us</a></li>
+          <li class="nav-li"><a class="nav-a" href="{% url 'contact' %}">Contact Us </a></li>
+        </ul>
+      </div>
+
+    </article>
+    <article class="nav-connect" style="visibility: hidden;">
+      <a href="tel:+918810280813" target="_blank">
+        <img class="nav-conimg" src="/static/image/Call small-size.svg" alt="">
+      </a>
+      <!-- <a href="mailto: info@sharkoverseas.com">
+          <img class="nav-conimg" src="/static/image/Mail small-size.svg" alt="">
+        </a>
+        <a href="https://wa.me/+918810280813" target="_blank">
+          <img class="nav-conimg" src="/static/image/whatsapp small-size.svg" alt="">
+        </a> -->
+    </article>
+    <article class="counsel">
+      <a href="#registr-sect"> <button class="btn" id="freeCounsellingbtn" onclick="openModal(event)">Free
+          Counselling</button> </a>
+    </article>
+  </section>
+</header>
+<script src="/static/js/header.js"></script>

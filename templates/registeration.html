@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shark Overseas | Registration</title>
+    <link rel="stylesheet" href="/static/css/index.min.css">
+</head>
+<body>
+    {% include 'partials/header.html' %}
+    <section id="registr-sect" data-aos="fade-up" data-aos-delay="400" data-aos-easing="ease-in-out"
+    data-aos-offset="120">
+    <article class="registration">
+      <aside class="registerImg">
+        <div class="question-mark1"><img class="mark-img" src="/static/image/Quesiton-mark1.svg" alt="..."></div>
+        <div class="question-mark2"><img class="mark-img" src="/static/image/Question-mark2.svg" alt="..."></div>
+        <div class="question-mark3"><img class="mark-img" src="/static/image/Question-mark3.svg" alt="..."></div>
+        <img src="/static/image/application-girl-img.svg" alt="...">
+      </aside>
+      <aside class="registerForm">
+        <ul class="reg-form" type="none">
+          <li class="register-li">
+            <div>
+              <h1 class="bold-txt headings"><span class="blueTxt">A</span>pplication Form</h1>
+            </div>
+
+          </li>
+          <li class="register-li reg-li">
+            <div class="register-center">
+              <p class="label">Name</p>
+              <input type="text" class="input inputname" name="name" placeholder="Enter your Full Name">
+            </div>
+          </li>
+          <li class="register-li reg-li">
+            <div class="register-center">
+              <p class="label">E-mail</p>
+              <input type="text" class="input inputemail" name="email" placeholder="Enter your Mail-I'd">
+            </div>
+
+          </li>
+          <li class="register-li reg-li">
+            <div class="register-center">
+              <p class="label">Contact No.</p>
+              <input type="text" class="input inputcontact" name="contact" placeholder="Enter your Contact No.">
+            </div>
+          </li>
+          <li class="register-li reg-li">
+            <div class="register-center">
+              <p class="label">Choose Your Course</p>
+              <input type="text" class="input inputcourse" name="course" placeholder="Medical">
+            </div>
+          </li>
+          <li class="register-li reg-li">
+            <div class="register-center">
+              <p class="btn-cmnt">
+                <span class="blueTxt">Click here</span>
+                to schedule a meeting with a Directress
+              </p>
+              <input type="submit" class="input submit" value="Apply Now">
+            </div>
+
+          </li>
+        </ul>
+      </aside>
+    </article>
+  </section>
+  {% include 'partials/footer.html' %}
+</body>
+</html>
